@@ -48,7 +48,13 @@ It segments your inventory along two dimensions into a **9-box matrix (`AX` to `
 
 ## Installation
 
-Clone the repository and install it in editable mode:
+Install directly from GitHub in one command:
+
+```bash
+pip install git+https://github.com/SohanDS07/abc_xyz-analysis.git
+```
+
+Or clone and install locally for development:
 
 ```bash
 git clone https://github.com/SohanDS07/abc_xyz-analysis.git
