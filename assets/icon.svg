@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="abc_xyz cute fox mascot logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="ax" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="by" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="cz" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Badge Background -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Cute Fox Ears -->
+  <path d="M30 46 L26 18 L50 32 Z" fill="url(#fur)" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M98 46 L102 18 L78 32 Z" fill="url(#fur)" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M33 41 L30 24 L45 34 Z" fill="#FED7AA"/>
+  <path d="M95 41 L98 24 L83 34 Z" fill="#FED7AA"/>
+
+  <!-- Cute Fox Head -->
+  <ellipse cx="64" cy="52" rx="34" ry="26" fill="url(#fur)"/>
+
+  <!-- Cream Cheeks -->
+  <path d="M30 53 Q46 50 64 68 Q40 76 30 53 Z" fill="#FFF7ED"/>
+  <path d="M98 53 Q82 50 64 68 Q88 76 98 53 Z" fill="#FFF7ED"/>
+
+  <!-- Friendly Sparkling Eyes -->
+  <circle cx="49" cy="48" r="4.8" fill="#0F172A"/>
+  <circle cx="79" cy="48" r="4.8" fill="#0F172A"/>
+  <circle cx="50.6" cy="46.4" r="1.7" fill="#FFFFFF"/>
+  <circle cx="80.6" cy="46.4" r="1.7" fill="#FFFFFF"/>
+
+  <!-- Rosy Blush -->
+  <ellipse cx="40" cy="56" rx="4.5" ry="2.6" fill="#FDA4AF" opacity="0.75"/>
+  <ellipse cx="88" cy="56" rx="4.5" ry="2.6" fill="#FDA4AF" opacity="0.75"/>
+
+  <!-- Cute Nose & Smile -->
+  <ellipse cx="64" cy="57" rx="4" ry="3" fill="#0F172A"/>
+  <path d="M59 62 Q64 66 69 62" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Mini 3x3 ABC-XYZ Matrix Card Held at Bottom -->
+  <rect x="31" y="74" width="66" height="40" rx="9" fill="#0F172A" stroke="#475569" stroke-width="1.8"/>
+
+  <!-- Row A -->
+  <rect x="37" y="79" width="16" height="8" rx="2.5" fill="url(#ax)"/>
+  <rect x="56" y="79" width="16" height="8" rx="2.5" fill="url(#ax)" opacity="0.8"/>
+  <rect x="75" y="79" width="16" height="8" rx="2.5" fill="url(#by)"/>
+
+  <!-- Row B -->
+  <rect x="37" y="90" width="16" height="8" rx="2.5" fill="url(#by)"/>
+  <rect x="56" y="90" width="16" height="8" rx="2.5" fill="url(#by)" opacity="0.72"/>
+  <rect x="75" y="90" width="16" height="8" rx="2.5" fill="#F59E0B"/>
+
+  <!-- Row C -->
+  <rect x="37" y="101" width="16" height="8" rx="2.5" fill="#F59E0B" opacity="0.78"/>
+  <rect x="56" y="101" width="16" height="8" rx="2.5" fill="url(#cz)" opacity="0.82"/>
+  <rect x="75" y="101" width="16" height="8" rx="2.5" fill="url(#cz)"/>
+
+  <!-- Tiny Paws Holding the Card -->
+  <ellipse cx="32" cy="88" rx="6" ry="5" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5"/>
+  <ellipse cx="96" cy="88" rx="6" ry="5" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5"/>
+</svg>
